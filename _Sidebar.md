@@ -9,4 +9,4 @@
 
 **Build**
 
-* [Assembly Guide 组装指引](https://github.com/jackytrabbit/littlewing/wiki/assembling)
+* [Assembly 组装](https://github.com/jackytrabbit/littlewing/wiki/assembly)
