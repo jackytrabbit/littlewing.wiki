@@ -1,7 +1,7 @@
 The overall structure is shown in the figure below:  
 整体结构如下图所示：
 
-![Structure](Render/structure.jpg)
+![Structure](https://github.com/jackytrabbit/littlewing/blob/main/Render/Structure.jpg)
 
 1) After printing the tophousing and bottom case, you need to insert heat-set inserts into the reserved positions on both cases before proceeding with subsequent assembly.  
    在打印上框和下框之后，你需要将热熔螺母插进上框和下框的预留位中，再进行后续组装。
