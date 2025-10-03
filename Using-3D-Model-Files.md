@@ -3,8 +3,8 @@
 There are three files in the Case Files folder, with the tophousing available in both Regular and HHKB options. All other components are compatible with both tophousing versions.  
 Case Files 文件夹中有三个文件，其中上框为 Regular 和 HHKB 可选。所有其他部件均可兼容这两个上框。
 
-The choice between these two top cases depends on:  
-选择这两个上框取决于：
+The choice between these two tophousing depends on:  
+选择哪个上框取决于：
 
 1) Whether you prefer the Regular (38 keys) or HHKB-like (36 keys) layout  
    你习惯使用 Regular（38键）还是 HHKB like（36键）布局
