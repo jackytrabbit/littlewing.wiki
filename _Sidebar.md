@@ -1,12 +1,12 @@
 **Little Wing Wiki**
 
-* [Introduction](https://github.com/jackytrabbit/littlewing/wiki)
+* [Introduction简介](https://github.com/jackytrabbit/littlewing/wiki)
 
 **Using Files**
 
-* [Using PCB Files](https://github.com/jackytrabbit/littlewing/wiki/Using-PCB-Files)
-* [Using 3D Model Files](https://github.com/jackytrabbit/littlewing/wiki/Using-3D-Model-Files)
+* [Using 3D Model Files模型使用](https://github.com/jackytrabbit/littlewing/wiki/Using-3D-Model-Files)
+* [Using PCB FilesPC文件使用](https://github.com/jackytrabbit/littlewing/wiki/Using-PCB-Files)
 
 **Build**
 
-* [Assembling](https://github.com/jackytrabbit/littlewing/wiki/assembling)
+* [Assembling组装](https://github.com/jackytrabbit/littlewing/wiki/assembling)
