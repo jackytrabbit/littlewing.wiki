@@ -1,5 +1,3 @@
-# 3D model Files in Case Files Folder / 外壳模型文件在Case File文件夹
-
 There are three files in the Case Files folder, with the tophousing available in both Regular and HHKB options. All other components are compatible with both tophousing versions.  
 Case Files 文件夹中有三个文件，其中上框为 Regular 和 HHKB 可选。所有其他部件均可兼容这两个上框。
 
