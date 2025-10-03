@@ -15,6 +15,10 @@ Please note the following / 请注意以下事项：
    This project requires the use of heat-set inserts.  
    *本项目需要使用热熔螺母。*
 
+**NuPhy Nano Series Low-Profile Switches / NuPhy Nano 系列矮轴**  
+  This project uses NuPhy nano series low-profile switches. Please check availability in your region before starting.
+  本项目使用了 NuPhy 的 nano 系列矮轴，请提前查看 NuPhy 的 nano 系列轴在你的区域是否有售。  
+
 **Support Channel**  
    If you encounter problems, you can join the [LAZYDESIGNERS Discord server](https://discord.gg/AV4qGSk) for assistance.  
    *如果有问题可以加入 [LAZYDESIGNERS 的 Discord server](https://discord.gg/AV4qGSk)。*
