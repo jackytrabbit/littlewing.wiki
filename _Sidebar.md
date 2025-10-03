@@ -5,7 +5,7 @@
 **Using Files**
 
 * [Using 3D Model Files 模型使用](https://github.com/jackytrabbit/littlewing/wiki/Using-3D-Model-Files)
-* [Using PCB Files PC文件使用](https://github.com/jackytrabbit/littlewing/wiki/Using-PCB-Files)
+* [Using PCB Files PCB文件使用](https://github.com/jackytrabbit/littlewing/wiki/Using-PCB-Files)
 
 **Build**
 
