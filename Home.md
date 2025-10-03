@@ -11,6 +11,10 @@ Please note the following / 请注意以下事项：
    All files come with no guarantee of complete usability. Users should have relevant experience and be able to troubleshoot issues independently.  
    *请注意所有文件并不能保证完全能够被使用，使用者应当有相应的经验，并能够自己解决问题。*
 
+**Heat-set Inserts Required**  
+   This project requires the use of heat-set inserts.  
+   *本项目需要使用热熔螺母。*
+
 **Support Channel**  
    If you encounter problems, you can join the [LAZYDESIGNERS Discord server](https://discord.gg/AV4qGSk) for assistance.  
    *如果有问题可以加入 [LAZYDESIGNERS 的 Discord server](https://discord.gg/AV4qGSk)。*
