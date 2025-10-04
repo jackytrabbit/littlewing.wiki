@@ -1,7 +1,7 @@
 # Welcome to the Little Wing wiki!
 
 Little Wing is a keyboard design by LAZYDESIGNERS. This repo is for a 3D printed low profile switch version of Little Wing.
-Little Wing 是LAZYDESIGNERS的键盘设计.本项目是Little Wing设计应用了Nuphy nano矮轴的3D打印版。
+Little Wing 是LAZYDESIGNERS的键盘设计。本项目是Little Wing设计应用了Nuphy nano矮轴的3D打印版。
 
 # Before You Start / 开始之前
 
