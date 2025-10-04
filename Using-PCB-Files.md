@@ -1,8 +1,8 @@
 Please note the following when using the PCB files:  
 请在使用 PCB 文件时注意以下事项：  
 
-1) The PCB design uses only basic design elements.  
-   PCB 设计仅使用了基础设计。  
+1) The PCB uses only basic design elements.  
+   PCB 仅使用了基础设计。  
 
 2) All footprints are specific to this version and no other compatibility is guaranteed.  
    所有封装仅用于此版本，不保证任何其他兼容性。  
