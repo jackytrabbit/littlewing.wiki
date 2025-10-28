@@ -13,5 +13,5 @@ Please note the following when using the PCB files:
 4) All JLC BOM related data is for reference only.  
    所有 JLC BOM 相关数据仅供参考。  
 
-5. Please independently evaluate all files for production reliability.  
+5. Please evaluate all files for production reliability at your own discretion.  
    请自行考量所有文件是否具备生产可靠性。  
